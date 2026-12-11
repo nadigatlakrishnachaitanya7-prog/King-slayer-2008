@@ -1,0 +1,6 @@
+{
+  "name": "Solara 2084 — Open-World Futuristic RPG",
+  "description": "An open-world futuristic coastal city RPG with raycast vehicle suspension physics, destructible environments, dynamic missions, wanted pursuits, and cybernetic upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
